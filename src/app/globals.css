@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: #17341d;
+  --color-primary-container: #2d4b32;
+  --color-primary-fixed: #c8ecc9;
+  --color-primary-fixed-dim: #adcfae;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #98ba9a;
+
+  --color-secondary: #805533;
+  --color-secondary-container: #fdc39a;
+  --color-secondary-fixed: #ffdcc5;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #794e2e;
+  --color-on-secondary-fixed: #301400;
+  --color-on-secondary-fixed-variant: #653d1e;
+
+  --color-surface: #fbf9f5;
+  --color-surface-dim: #dbdad6;
+  --color-surface-container: #efeeea;
+  --color-surface-container-low: #f5f3ef;
+  --color-surface-container-high: #eae8e4;
+  --color-surface-container-highest: #e4e2de;
+  --color-surface-container-lowest: #ffffff;
+
+  --color-on-surface: #1b1c1a;
+  --color-on-surface-variant: #424842;
+  --color-background: #fbf9f5;
+
+  --color-outline: #737971;
+  --color-outline-variant: #c2c8bf;
+
+  --color-error: #ba1a1a;
+
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-headline);
+}
+
+::selection {
+  background-color: var(--color-secondary-fixed);
+  color: var(--color-on-secondary-fixed);
 }
